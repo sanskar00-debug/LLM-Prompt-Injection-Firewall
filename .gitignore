@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local runtime audit logs
+security_audit.log
+*.log
+
+# Virtual environments & editor settings
+.venv/
+venv/
+.vscode/
